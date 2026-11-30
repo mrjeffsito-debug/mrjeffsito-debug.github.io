@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mrjeffsito_debug.twa",
+        "sha256_cert_fingerprints": ["2A:0A:2E:87:AC:75:6E:89:7F:62:B8:5F:3E:6E:C7:B4:3F:88:7B:0C:FD:B3:08:8F:64:EF:F8:0A:97:C0:E3:DF"]
+      }
+    }]
